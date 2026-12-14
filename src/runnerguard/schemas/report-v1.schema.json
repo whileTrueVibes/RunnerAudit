@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://runnerguard.dev/schemas/report-v1.schema.json",
+  "$comment": "Starter schema stub created during setup. Full report fields will be finalized in the reporting spec.",
+  "title": "RunnerGuard Report Schema v1",
+  "type": "object",
+  "required": ["schema_version", "tool_version"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "tool_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

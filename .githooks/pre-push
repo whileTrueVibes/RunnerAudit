@@ -1,0 +1,12 @@
+#!/usr/bin/env sh
+set -eu
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ] || [ "$local_ref" = "refs/heads/main" ]; then
+    echo "[pre-push] ERROR: Direct push to main is blocked. Push a feat/... or fix/... branch and open a PR." >&2
+    exit 1
+  fi
+done
+
+echo "[pre-push] Running full verification suite..."
+uv run python scripts/verify.py
