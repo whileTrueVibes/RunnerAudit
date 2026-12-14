@@ -1,0 +1,31 @@
+# Python & packaging
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env*
+!.env.example
+
+# Local ad-hoc scan outputs & test configs
+*.local.toml
+report.json
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

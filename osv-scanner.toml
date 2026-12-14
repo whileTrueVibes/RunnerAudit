@@ -1,0 +1,15 @@
+# OSV-Scanner config (https://google.github.io/osv-scanner/configuration/).
+# Applies to lockfiles in this directory only (e.g. uv.lock at the repo root).
+#
+# Rules for ignoring a vulnerability:
+# - Ignore only after checking the vulnerable code path is not reachable, or no fix exists yet.
+# - Every [[IgnoredVulns]] entry MUST have `reason` and `effectiveUntil`.
+# - `effectiveUntil` is at most 90 days from the day the entry is added; after that the scan fails again.
+#   Use `effectiveUntil`, not the deprecated `ignoreUntil`.
+# - Record the decision in docs/DECISIONS.md.
+#
+# Example:
+# [[IgnoredVulns]]
+# id = "GHSA-xxxx-xxxx-xxxx"
+# effectiveUntil = 2027-03-01
+# reason = "Only used in dev tooling; no fixed version yet. Re-check before expiry."
